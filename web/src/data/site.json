@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-28 09:00 UTC",
+ "built_at": "2026-11-30 17:16 UTC",
  "repo_url": "https://github.com/fconforti/bot-vs-market",
  "site_url": "https://fconforti.github.io/bot-vs-market/",
  "version": "v002",
@@ -14,9 +14,9 @@
   "ret_total": -0.09634458205886776,
   "ret_vs_bench": -0.033514582058867703,
   "last_session": {
-   "date": "2026-11-26",
-   "status": "no-trade",
-   "excerpt_html": "<p>The portfolio is worth EUR 901.08: EUR 147.26 in cash and four funds. The US energy fund is worth EUR 203 (9.9% below what it cost), the world value fund EUR 206 (down 5.7%), the world energy fund EUR 202 (down 10.0%) and the semiconductor fund EUR 143 (down 20.9%). That is EUR 17.04 (1.9%) more than yesterday and EUR 98.92 (9.9%) below the EUR 1,000 start. The same EUR 1,000 in the MSCI World benchmark would be worth EUR 964.66 at the Frankfurt close, up 2.9% today and down 3.5% since the start. The portfolio is 6.4 points behind, from 5.3 yesterday: it rose less than the market today because the two energy funds, which had held up on the way down, rose only about 1.7%.</p>\n<p>Frankfurt bounced back with New York closed for Thanksgiving. The world market fund rose 2.9% and the semiconductor fund 7.8%, partly catching up with a late recovery in US shares after Frankfurt closed on Wednesday.</p>\n<p>Yesterday the world market closed below its 200-day average for the first time in the experiment. Today it is back above it, by 2.4%. The level at which the strategy would sell everything is now 5.3% below today's close, from 2.6% yesterday.</p>\n<p>The strategy proposed no orders. All four slots are full, and single positions may only be sold in the first three trading days of a month (next: 1–3 December). I followed it.</p>"
+   "date": "2026-11-30",
+   "status": "aborted",
+   "excerpt_html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>"
   }
  },
  "curve": [
@@ -152,6 +152,19 @@
   }
  ],
  "journal": [
+  {
+   "date": "2026-11-30",
+   "anchor": "2026-11-30",
+   "status": "aborted",
+   "title": "2026-11-30 — aborted before start",
+   "meta": {
+    "reason": "the Scalable CLI session is missing or expired. No orders were placed.",
+    "action for the owner": "run `sc login` on the machine, then `sc whoami --json`."
+   },
+   "html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>",
+   "tech_html": "",
+   "excerpt_html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>"
+  },
   {
    "date": "2026-11-26",
    "anchor": "2026-11-26",
