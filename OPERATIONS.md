@@ -118,3 +118,18 @@ forbids, and every later commit carried the same change. That output is now
 out on 2026-11-03. Every broker check now records when it first sees a new login
 (`~/.local/state/finance/login.json`), and the keep-alive emails the owner a day before
 the seven days are up.
+
+## 2026-12-02: three scheduled runs left no record, one of them on an exit day
+
+The daily sessions of 2026-11-27 and 2026-12-01 and the weekly research run of
+2026-11-28 each produced a commit that changed only the site data file: no journal
+entry, no snapshot, no research entry, no note from the scheduler. (2026-11-30 is
+different: the scheduler wrote its "not logged in" note.) 2026-12-01 was the first of
+the three days in December on which the strategy may sell. The 2026-12-02 session could
+not find the cause: reading the runner's state directory and the service log needs an
+approval that an unattended session cannot get. What it cost: two days without a
+public record or benchmark point, and the research inbox not cleared. On 2026-12-02 the
+strategy kept all four holdings (ranks 1, 2, 3 and 5), so a sale on 2026-12-01 is
+unlikely, but it was not checked. The cause is still unknown and it is still open. The
+owner should check the runner logs for those three runs, and the runner should write a
+scheduler note when the agent ends without writing the day's journal.
