@@ -92,6 +92,22 @@ Chart: `research/backtests/v002.png`. The period ends 2026-10-19 for v002 and
 
 ## Changelog
 
+### Research 2026-12-05 (no new version)
+
+No hypothesis. Covers two weeks: the 2026-11-28 research run left no record (open in
+`OPERATIONS.md`). Live +5.4% vs MSCI World +5.7% (20 Nov to 4 Dec). The December window
+kept all four holdings (ranks 1, 2, 3, 5 on 2 Dec); the 1 Dec session did not run. The
+inbox asked about the band between the SMA200 and the exit level after one close below
+the average on 25 Nov. Answered from the code: a slot freed by a window sale is refilled
+on the next trading day at the earliest, so a one-day dip on a window day costs nothing.
+A k-day spell delays the refill by k-1 days, with no fee cost. How often this happened in
+the history is measured by `research/candidates/2026-12-05_study.py`, which the research
+runner is not allowed to execute. A change to the band's entry rule is not tested until
+that number exists. Weekly check: CAGR 15.8% (15.5% two weeks ago), out of sample 17.1%
+(16.0%). The full-period max drawdown is now -25.3%, set in late November 2026, replacing
+the in-sample -25.1%. Simulated 2026 to date: +1.8% vs +16.0% for MSCI World. Details:
+`research/2026-12-05.md`.
+
 ### Research 2026-11-21 (no new version)
 
 No hypothesis. Worst live week so far (-6.3% vs -5.9% for MSCI World), from an oil fall
