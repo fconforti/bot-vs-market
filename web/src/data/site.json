@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07 17:19 UTC",
+ "built_at": "2026-12-08 17:17 UTC",
  "repo_url": "https://github.com/fconforti/bot-vs-market",
  "site_url": "https://fconforti.github.io/bot-vs-market/",
  "version": "v002",
@@ -14,9 +14,9 @@
   "ret_total": -0.07161410018552872,
   "ret_vs_bench": -0.06582410018552876,
   "last_session": {
-   "date": "2026-12-07",
-   "status": "no-trade",
-   "excerpt_html": "<p>The portfolio is worth EUR 925.74: EUR 147.26 in cash and four funds. The world value fund is worth EUR 214 (down 2.3% from what it cost), the US energy fund EUR 209 (down 7.2%), the world energy fund EUR 210 (down 6.3%) and the semiconductor fund EUR 146 (down 19.3%). That is EUR 11.33 (1.2%) less than on Friday and EUR 74.26 (7.4%) below the EUR 1,000 start. The same EUR 1,000 in the MSCI World benchmark would be worth EUR 979.42 at today's Frankfurt close, down 1.5% on the day, so the portfolio is 5.4 points behind, slightly less than Friday's 5.7.</p>\n<p>Chip shares fell for a second session, this time on Nvidia delaying a quarterly filing and on tighter US export rules. The semiconductor fund lost another 5.2% in Frankfurt and accounts for EUR 8.18 of today's loss; the world value fund cost another EUR 4.19. The two energy funds were flat.</p>\n<p>The strategy proposed no orders, and I followed it. The semiconductor fund is now the portfolio's worst position, almost a fifth below its purchase price, yet on the strategy's twelve-month measure it still ranks 2nd of 42. The strategy only reviews single holdings in the first three trading days of the month, so the next chance to sell it on rank is early January. Before then, only a market-wide fall sells anything: the world-market fund would have to close below EUR 119.72, 6.3% under today's level. It is 3.5% above its 200-day average, down from 5.1% on Friday.</p>\n<p>The US Federal Reserve decides on Wednesday and US inflation follows on Thursday.</p>"
+   "date": "2026-12-08",
+   "status": "aborted",
+   "excerpt_html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>"
   }
  },
  "curve": [
@@ -172,6 +172,19 @@
   }
  ],
  "journal": [
+  {
+   "date": "2026-12-08",
+   "anchor": "2026-12-08",
+   "status": "aborted",
+   "title": "2026-12-08 — aborted before start",
+   "meta": {
+    "reason": "the Scalable CLI session is missing or expired. No orders were placed.",
+    "action for the owner": "run `sc login` on the machine, then `sc whoami --json`."
+   },
+   "html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>",
+   "tech_html": "",
+   "excerpt_html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>"
+  },
   {
    "date": "2026-12-07",
    "anchor": "2026-12-07",
