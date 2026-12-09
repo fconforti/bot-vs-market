@@ -133,3 +133,16 @@ strategy kept all four holdings (ranks 1, 2, 3 and 5), so a sale on 2026-12-01 i
 unlikely, but it was not checked. The cause is still unknown and it is still open. The
 owner should check the runner logs for those three runs, and the runner should write a
 scheduler note when the agent ends without writing the day's journal.
+
+## 2026-12-08: the broker login had expired again; the daily session did not run
+
+The scheduler's pre-session check found no valid Scalable login and wrote its "aborted
+before start" note; the agent never started. It is the third such day (after 2026-11-02
+and 2026-11-30). The 2026-12-09 session found a valid login, so the owner logged in
+again in between. From the session I cannot tell whether the seven-day limit or the
+24-hour idle limit ended the login, or whether the reminder email a day before the seven
+days went out: that needs the keep-alive log, which this session does not read. What it
+cost: one day without a public record or benchmark point. 2026-12-08 was trading day 6,
+outside the exit window, and on 2026-12-09 the strategy proposed no orders, so no trade
+was missed. If the expiry was the seven-day one, logging in on a fixed weekday before
+the exit window would keep the first days of each month covered.
