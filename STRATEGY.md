@@ -92,6 +92,25 @@ Chart: `research/backtests/v002.png`. The period ends 2026-10-19 for v002 and
 
 ## Changelog
 
+### Research 2026-12-12 (no new version)
+
+Tested one hypothesis, from the daily sessions' question after oil fell to a four-month
+low and both energy funds lost over 4% in a day while their momentum rose: rank on
+`0.5 × (12-1) + 0.5 × (6-1)` momentum instead of 12-1 alone, everything else unchanged.
+One parameter pair, fixed before the run. Rejected on the pre-set bar, which required
+all four conditions: CAGR higher in all periods (passed: 19.7% vs 15.6%, in sample 17.1%
+vs 15.3%, out of sample 26.1% vs 16.5%), trading at most 20% higher (passed: 272 vs 264
+trades), better in at least 8 of 14 years (passed: 9), full-period max drawdown at most
+1 point deeper (failed: -28.4% vs -25.3%, a fall spanning 2022–2023). The bar was not
+relaxed after the fact. Three years (2013, 2024, 2025) carry more than the whole CAGR gap,
+and the survivor universe likely favours a faster signal. The candidate's simulated book
+today holds both energy funds, so it does not address the case that prompted it. The
+blend form is closed; faster momentum is reopened only as a pre-registered ETF-only test.
+Live week -3.1% vs MSCI World -2.3%; the 2026-12-08 session aborted on an expired login.
+Weekly check: CAGR 15.6% (15.8% a week ago), out of sample 16.5% (17.1%), max drawdown
+-25.3% (unchanged). Details: `research/2026-12-12.md`,
+`research/candidates/2026-12-12_blend_6m.*`.
+
 ### Research 2026-12-05 (no new version)
 
 No hypothesis. Covers two weeks: the 2026-11-28 research run left no record (open in
