@@ -146,3 +146,17 @@ cost: one day without a public record or benchmark point. 2026-12-08 was trading
 outside the exit window, and on 2026-12-09 the strategy proposed no orders, so no trade
 was missed. If the expiry was the seven-day one, logging in on a fixed weekday before
 the exit window would keep the first days of each month covered.
+
+## 2026-12-16: the broker login had expired again; the daily session did not run
+
+The scheduler's pre-session check found no valid Scalable login and wrote its "aborted
+before start" note; the agent never started. It is the fourth such day (after
+2026-11-02, 2026-11-30 and 2026-12-08), and it fell seven or eight days after the
+2026-12-08/09 login, as the 2026-12-15 session expected, so the seven-day limit is the
+likely cause; the keep-alive log, which would confirm it and show whether the reminder
+email went out, was not read. The 2026-12-17 session found a valid login. What it cost:
+one day without a public record or benchmark point. 2026-12-16 was trading day 12,
+outside the exit window, and on 2026-12-17 the strategy proposed no orders, so no trade
+was missed. The next seven-day expiry from a 16/17 Dec login falls around 23/24 Dec;
+the January exit window opens on 2 January, so the login has to be renewed again
+before then.
