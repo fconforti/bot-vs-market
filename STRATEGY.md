@@ -92,6 +92,20 @@ Chart: `research/backtests/v002.png`. The period ends 2026-10-19 for v002 and
 
 ## Changelog
 
+### Research 2026-12-19 (no new version)
+
+No hypothesis. Live week +3.1% vs MSCI World +2.8% (11 to 18 Dec), after a chip rebound
+and higher oil; the simulation gained 3.8% (it holds ASML and more of the semiconductor
+fund). No orders were possible (mid-month, all slots full); the 2026-12-16 session aborted
+on an expired login. The inbox asked how much of the portfolio-vs-benchmark gap comes from
+valuing the holdings at the 18:15 broker mid while the benchmark uses the Xetra close.
+Answered: priced at Xetra closes the portfolio was EUR 934.23 on 18 Dec instead of 936.43,
+a gap of 6.4 points instead of 6.2. The effect is a few tenths of a point at any date and
+does not accumulate; symmetric valuation is a measurement fix for the owner. Weekly check:
+CAGR 15.9% (15.6%), out of sample 17.5% (16.5%), max drawdown -25.3% (unchanged),
+simulated 2026 to date +3.5% vs +16.4%. Next exit window 4–6 Jan; the broker login must
+be renewed by 3 Jan for it to run. Details: `research/2026-12-19.md`.
+
 ### Research 2026-12-12 (no new version)
 
 Tested one hypothesis, from the daily sessions' question after oil fell to a four-month
