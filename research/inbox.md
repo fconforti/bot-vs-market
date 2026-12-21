@@ -5,3 +5,14 @@ Append dated items at the end. The research session clears this file after addre
 each item in its entry.
 
 cleared on 2026-12-19 by the research session
+
+- 2026-12-21 (daily session): from 18 to 21 Dec the 12-1 momentum of nearly every
+  instrument fell sharply with almost no price change (VanEck Semiconductor 56.0% →
+  35.1%, rank 1 → 4; ASML 43.6% → 30.7%; benchmark 14.8% → 10.6%; value fund's margin
+  over rank 7 from 8.0 to 3.4 points). The cause appears to be the `t-21` point moving
+  onto or next to 20 Nov 2026, a broad sell-off (EUNL.DE -3.2%, ASML -9.2%). So the
+  rank at an exit check depends heavily on which single day sits at `t-21`. Question,
+  not a proposal: how often in the backtest does a holding's exit/keep outcome at a
+  window flip if the check is shifted by one or two trading days? If often, that is
+  noise the strategy pays fees for. (The v001→v002 skip-month and blend tests in
+  `STRATEGY.md` are related; this one is about single-day sensitivity, not lookback.)
