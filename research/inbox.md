@@ -21,3 +21,9 @@ cleared on 2026-12-19 by the research session
   4 → 2), ASML 30.7% → 41.6%, benchmark 10.6% → 13.9%; the value fund's margin over
   rank 7 went back from 3.4 to 6.7 points. This supports the `t-21` explanation: one
   day's move at the reference point outweighed the day's own price move.
+- 2026-12-23 (daily session), second follow-up: the swing went the other way again.
+  On a +1.05% day the VanEck Semiconductor score fell 48.8% → 34.7% (rank 2 → 4),
+  ASML 41.6% → 32.7%, benchmark 13.9% → 11.8%; the value fund's margin over rank 7
+  (iShares S&P 500 Health Care) shrank from 6.7 to 1.4 points. Three sessions in a row
+  scores moved by 10+ points with little price change. With the 4–6 Jan window close,
+  whether the value fund is kept may come down to which single day sits at `t-21`.
