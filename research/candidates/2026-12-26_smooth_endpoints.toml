@@ -1,0 +1,30 @@
+# Candidate 2026-12-26_smooth_endpoints: v002 parameters plus endpoint averaging in the momentum score.
+# Only [momentum].endpoint_avg_days is new; everything else is v002.
+version = "v002-smooth_endpoints"
+
+[trend]
+isin = "IE00B4L5Y983"
+sma_days = 200
+exit_band = 0.03
+
+[momentum]
+lookback_days = 252
+skip_days = 21
+min_history_days = 260
+endpoint_avg_days = 5        # each endpoint is the mean of 5 closes ending at t-21 / t-252; fixed before the run
+
+[selection]
+top_n = 4
+hold_rank = 7
+rebalance_window_days = 3
+exit_on_negative_momentum = true
+exits_only_in_rebalance_window = true
+sleeve_types = ["etf", "stock", "etc", "crypto"]
+
+[sizing]
+target_weight = 0.25
+order_cap_pct_of_nav = 0.24
+min_order_eur = 100
+price_buffer = 0.01
+cash_reserve_eur = 5
+max_orders_per_day = 2

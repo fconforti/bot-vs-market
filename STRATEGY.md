@@ -92,6 +92,25 @@ Chart: `research/backtests/v002.png`. The period ends 2026-10-19 for v002 and
 
 ## Changelog
 
+### Research 2026-12-26 (no new version)
+
+Tested one hypothesis, from three daily-session notes (21–23 Dec) that the 12-1 score
+jumped by 10–20 points a day with little price change, as a sharp sell-off day (20 Nov)
+passed through the `t-21` point: average each endpoint of the score over 5 closes
+(`mean(close[t-25..t-21]) / mean(close[t-256..t-252]) - 1`), everything else unchanged.
+Width fixed before the run, not swept. The claimed benefit was less churn. Rejected on
+the pre-set bar, which required all four: at least 10% fewer trades (failed: 244 vs 264,
+-7.6%), CAGR within 0.5 points in every period (passed: 17.9% vs 15.8%, in sample 16.5%
+vs 15.2%, out of sample 21.3% vs 17.3%), full-period max drawdown at most 1 point deeper
+(failed: -27.4% vs -25.3%, 2022 -18.4% vs -7.6%), worse in at most 8 of 14 years (passed:
+6). The higher CAGR is read as path dependence, not edge: two economically equivalent
+rules differ by 2–4 points a year in this backtest, which sets the noise floor for future
+candidates. Not to be retested with other widths. Live week +1.0% vs MSCI World +0.8%
+(18 to 23 Dec); simulation -0.6%. Weekly check: CAGR 15.8% (15.9%), out of sample 17.3%
+(17.5%), max drawdown -25.3% (unchanged), simulated 2026 to date +2.9% vs +17.4%. January
+window 4–6 Jan; the world value fund is 1.4 points above rank 7. Details:
+`research/2026-12-26.md`, `research/candidates/2026-12-26_smooth_endpoints.*`.
+
 ### Research 2026-12-19 (no new version)
 
 No hypothesis. Live week +3.1% vs MSCI World +2.8% (11 to 18 Dec), after a chip rebound
