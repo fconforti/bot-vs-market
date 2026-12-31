@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-30 17:15 UTC",
+ "built_at": "2026-12-31 17:17 UTC",
  "repo_url": "https://github.com/fconforti/bot-vs-market",
  "site_url": "https://fconforti.github.io/bot-vs-market/",
  "version": "v002",
@@ -14,9 +14,9 @@
   "ret_total": -0.04175901318758457,
   "ret_vs_bench": -0.056249013187584684,
   "last_session": {
-   "date": "2026-12-30",
-   "status": "aborted",
-   "excerpt_html": "<ul>\n<li>This note was added automatically by the scheduler; the agent never started.</li>\n</ul>"
+   "date": "2026-12-31",
+   "status": "market-closed",
+   "excerpt_html": "<p>Thursday 31 December 2026 is New Year's Eve, a holiday for the Frankfurt exchange (Xetra), so there is no session and no trade today. The latest recorded value of the portfolio is EUR 955.51, from the close of 29 December: EUR 147.26 in cash and four funds, 4.4% below the EUR 1,000 start and 6.2 points behind the MSCI World benchmark. Yesterday's session did not run because the connection to the broker had lapsed, so there is no valuation for 30 December. Frankfurt is also closed on 1 January; the next session is Monday 4 January, the first day of the monthly review.</p>"
   }
  },
  "curve": [
@@ -232,6 +232,20 @@
   }
  ],
  "journal": [
+  {
+   "date": "2026-12-31",
+   "anchor": "2026-12-31",
+   "status": "market-closed",
+   "title": "2026-12-31 — daily session",
+   "meta": {
+    "mode": "live",
+    "strategy": "v002",
+    "orders": "0 proposed, 0 executed, 0 rejected"
+   },
+   "html": "<h2>The day</h2>\n<p>Thursday 31 December 2026 is New Year's Eve, a holiday for the Frankfurt exchange (Xetra), so there is no session and no trade today. The latest recorded value of the portfolio is EUR 955.51, from the close of 29 December: EUR 147.26 in cash and four funds, 4.4% below the EUR 1,000 start and 6.2 points behind the MSCI World benchmark. Yesterday's session did not run because the connection to the broker had lapsed, so there is no valuation for 30 December. Frankfurt is also closed on 1 January; the next session is Monday 4 January, the first day of the monthly review.</p>\n<h2>Market view</h2>\n<p>Not written: the market is closed.</p>\n<h2>Positions</h2>\n<p>Unchanged since the 29 December session.</p>\n<h2>Decision</h2>\n<p>No decision: the market is closed.</p>",
+   "tech_html": "<h3>0. Session facts</h3>\n<pre><code class=\"language-json\">{\n  &quot;date&quot;: &quot;2026-12-31&quot;,\n  &quot;date_override&quot;: false,\n  &quot;weekday&quot;: &quot;Thursday&quot;,\n  &quot;trading_day&quot;: false,\n  &quot;holiday&quot;: true,\n  &quot;session_time&quot;: &quot;18:15 Europe/Rome&quot;,\n  &quot;dry_run&quot;: false,\n  &quot;sc_mode&quot;: &quot;live&quot;,\n  &quot;sc_logged_in&quot;: true,\n  &quot;halted&quot;: false,\n  &quot;orders_attempted_today&quot;: 0,\n  &quot;max_orders_per_day&quot;: 2,\n  &quot;strategy_version&quot;: &quot;v002&quot;,\n  &quot;venue&quot;: &quot;SEIX&quot;,\n  &quot;benchmark_isin&quot;: &quot;IE00B4L5Y983&quot;,\n  &quot;git_head&quot;: &quot;dc7a370&quot;,\n  &quot;journal_file&quot;: &quot;journal/2026-12-31.md&quot;,\n  &quot;snapshot_file&quot;: &quot;portfolio/2026-12-31.json&quot;,\n  &quot;inbox_file&quot;: &quot;research/inbox.md&quot;,\n  &quot;mistakes_file&quot;: &quot;MISTAKES.md&quot;,\n  &quot;operations_file&quot;: &quot;OPERATIONS.md&quot;\n}\n</code></pre>\n<p><code>trading_day: false</code>, <code>holiday: true</code>: session stopped per step 0. NAV EUR 955.51 and cash EUR 147.26 taken from the most recent snapshot, <code>portfolio/2026-12-29.json</code> (<code>taken_at</code> 2026-12-29T17:17:33+00:00); the start and benchmark comparison (-4.4%, 6.2 points behind) are as reported in <code>journal/2026-12-29.md</code>. The 2026-12-30 session was aborted by the runner before the agent started (<code>sc</code> not logged in, see <code>journal/2026-12-30.md</code>); <code>sc_logged_in</code> is <code>true</code> again today. No snapshot taken, no orders.</p>",
+   "excerpt_html": "<p>Thursday 31 December 2026 is New Year's Eve, a holiday for the Frankfurt exchange (Xetra), so there is no session and no trade today. The latest recorded value of the portfolio is EUR 955.51, from the close of 29 December: EUR 147.26 in cash and four funds, 4.4% below the EUR 1,000 start and 6.2 points behind the MSCI World benchmark. Yesterday's session did not run because the connection to the broker had lapsed, so there is no valuation for 30 December. Frankfurt is also closed on 1 January; the next session is Monday 4 January, the first day of the monthly review.</p>"
+  },
   {
    "date": "2026-12-30",
    "anchor": "2026-12-30",
