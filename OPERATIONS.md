@@ -160,3 +160,16 @@ outside the exit window, and on 2026-12-17 the strategy proposed no orders, so n
 was missed. The next seven-day expiry from a 16/17 Dec login falls around 23/24 Dec;
 the January exit window opens on 2 January, so the login has to be renewed again
 before then.
+
+## 2026-12-30: the broker login had expired again; the daily session did not run
+
+Logged on 2027-01-02 by the research session, because the two sessions in between stopped at
+the holiday check. The scheduler's pre-session check found no valid Scalable login and wrote
+its "aborted before start" note; the agent never started. It is the fifth such day (after
+2026-11-02, 2026-11-30, 2026-12-08 and 2026-12-16). Whether the seven-day limit or the
+24-hour idle limit ended the login was not checked. What it cost: no portfolio valuation for
+the last trading day of the year. 2026-12-30 was outside the exit window, the world fund
+closed 7.0% above its 200-day average and all four slots were full, so no trade was missed.
+The runner's login record shows no login at 14:05 on 2026-12-31 and a valid one at 18:17, so
+the seven-day limit next falls on the afternoon of 2027-01-07. The exit window of 4–6 January
+is covered; the 7 January session needs a new login first.

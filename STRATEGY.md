@@ -92,6 +92,20 @@ Chart: `research/backtests/v002.png`. The period ends 2026-10-19 for v002 and
 
 ## Changelog
 
+### Research 2027-01-02 (no new version)
+
+No hypothesis. The inbox asked whether an exactly repeated close should be flagged as stale
+before the January window. Dismissed: the score uses only the closes at `t-21` and `t-252`,
+so a repeated latest close cannot change that day's rank, and both reported repeats were
+within about 0.25% of the broker's own prices. For the same reason the January scores can be
+computed in advance: by hand, the four holdings rank 1st to 5th on 4, 5 and 6 January, each
+at least 8 points above 8th place, so no rank-based sale is expected. Live week +1.1% vs
+MSCI World +1.1% (23 to 29 Dec); the 2026-12-30 session aborted on an expired login. Year
+end: simulated 2026 +4.4% vs +19.3%. The simulation beat the benchmark in 6 of 14 calendar
+years, and its whole advantage comes from 2020 and 2024. Weekly check: CAGR 15.9% (15.8%),
+out of sample 17.6% (17.3%), max drawdown -25.3% (unchanged). Details:
+`research/2027-01-02.md`.
+
 ### Research 2026-12-26 (no new version)
 
 Tested one hypothesis, from three daily-session notes (21–23 Dec) that the 12-1 score
